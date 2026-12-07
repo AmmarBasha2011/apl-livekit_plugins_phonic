@@ -1,0 +1,20 @@
+{
+  "name": "livekit_plugins_phonic",
+  "package": "livekit-plugins-phonic",
+  "version": "1.0.0",
+  "title": "مكتبة livekit_plugins_phonic — مكتبة livekit للغة APL للغة APL",
+  "description": "مكتبة livekit للغة APL. كلمات عربية للغة APL تلف حزمة livekit.",
+  "entry": "livekit_plugins_phonic_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "livekit-plugins-phonic"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "livekit_plugins_phonic"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-livekit_plugins_phonic"
+}
